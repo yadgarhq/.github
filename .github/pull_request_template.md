@@ -9,8 +9,8 @@
   the comments; you may not delete the headings.
 
   RULES THE CHECK APPLIES, exactly:
-    1. All five `##` headings must be present: What, Why, Changelog,
-       Verification, Risk.
+    1. All six `##` headings must be present: What, Why, Changelog,
+       Breaking?, Verification, Risk.
     2. Each must contain at least one non-comment, non-blank line.
     3. EVERY line under `## Changelog` must be a Conventional Commits bullet:
          - <type>[optional (scope)][optional !]: <description>
